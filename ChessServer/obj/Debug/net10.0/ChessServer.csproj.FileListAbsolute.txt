@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\bin\Debug\net10.0\ChessServer.exe
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\bin\Debug\net10.0\ChessServer.deps.json
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\bin\Debug\net10.0\ChessServer.runtimeconfig.json
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\bin\Debug\net10.0\ChessServer.dll
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\bin\Debug\net10.0\ChessServer.pdb
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.AssemblyInfo.cs
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.dll
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\refint\ChessServer.dll
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.pdb
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ChessServer.genruntimeconfig.cache
+C:\Users\user\Desktop\Inventory\ChessServer\ChessServer\obj\Debug\net10.0\ref\ChessServer.dll
